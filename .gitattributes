@@ -1,0 +1,6 @@
+# Store every script with LF in the repo so raw downloads pipe cleanly into sh.
+# CRLF in a .sh file makes bash fail with "bad interpreter: no such file or directory".
+* text=auto eol=lf
+
+# Checked out as CRLF on Windows, still stored as LF. PowerShell reads either.
+*.ps1 text eol=crlf
