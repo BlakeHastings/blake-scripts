@@ -1,0 +1,1 @@
+$d=Join-Path $env:USERPROFILE '.local\bin'; $p=[Environment]::GetEnvironmentVariable('Path','User'); if($p -split ';' -notcontains $d){[Environment]::SetEnvironmentVariable('Path',($p.TrimEnd(';')+';'+$d).Trim(';'),'User')}
